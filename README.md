@@ -6,8 +6,9 @@
 ![Workflow](https://img.shields.io/github/actions/workflow/status/Alexvlntn/legion-del-mal/ci.yml) ![Release](https://img.shields.io/github/v/release/Alexvlntn/legion-del-mal) ![Issues](https://img.shields.io/github/issues/Alexvlntn/legion-del-mal) ![Último commit](https://img.shields.io/github/last-commit/Alexvlntn/legion-del-mal) ![Licencia](https://img.shields.io/github/license/Alexvlntn/legion-del-mal?cacheSeconds=60)
 
 # CAMBIO ADICIONAL DE TEST
+## CAMBIO DE REVIEW DE GITHUB POR PR
 
-# 🦹‍♂️ La Legión del Mal
+# 🦹‍♂️ La Legión del Mal - modificacion 
 
 > _"El mundo no se conquista con fuerza bruta, se conquista con un buen plan y control de versiones."_
 > — Lex Luthor, fundador
