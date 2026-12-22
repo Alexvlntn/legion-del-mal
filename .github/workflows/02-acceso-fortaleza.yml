@@ -12,4 +12,20 @@ jobs:
                 echo ""
                 echo "Buscar los archivos"
                 ls -lah
-                echo "🦐"
+                echo "---(🦐)---"
+
+            - name: Se da acceso 
+              run: actions/checkout@v4
+
+            - name: "Ingresar a archivos"
+              run: |
+                echo "Ingresando a los archivos"
+                ls -lah
+                echo "---(🦐)---"
+                echo ""
+                echo "planes:"
+                ls planes/
+                echo "villanos:"
+                ls villanos/
+                echo "inteligencia:"
+                ls inteligencia/
