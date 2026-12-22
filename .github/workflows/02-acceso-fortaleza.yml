@@ -25,7 +25,7 @@ jobs:
                 echo ""
                 echo "planes:"
                 ls planes/
-                echo "villanos:"
-                ls villanos/
+                echo "miembros:"
+                ls miembros/
                 echo "inteligencia:"
                 ls inteligencia/
