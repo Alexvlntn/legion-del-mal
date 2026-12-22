@@ -15,7 +15,7 @@ jobs:
                 echo "---(🦐)---"
 
             - name: Se da acceso 
-              run: actions/checkout@v4
+              uses: actions/checkout@v4
 
             - name: "Ingresar a archivos"
               run: |
