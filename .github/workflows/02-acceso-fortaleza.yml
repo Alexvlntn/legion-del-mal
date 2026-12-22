@@ -11,5 +11,5 @@ jobs:
                 echo "Agente ${{github.actor}} llega a la fortaleza"
                 echo ""
                 echo "Buscar los archivos"
-                ls lah
+                ls -lah
                 echo "🦐"
