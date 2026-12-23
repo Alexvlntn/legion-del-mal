@@ -12,6 +12,19 @@ on:
                     - Joker
                     - Thanos
                     - Magneto
+            mensaje: 
+                description: "Ingrese el mensaje a transmitir:"
+                required: true
+                default: "mensaje default: (🦐) mensaje de prueba"
+
+            prioridad:
+                description: "Seleccione la prioridad del mensaje:"
+                required: true
+                type: choice
+                options:
+                    - alta
+                    - media
+                    - baja
 
 jobs:
     transmitir-mensaje:
@@ -22,5 +35,9 @@ jobs:
             - name: quien accedio
               env: 
                 VILLANO: ${{inputs.villano}}
+                MENSAJE: ${{inputs.mensaje}}
+                PRIORIDAD: ${{inputs.prioridad}}
               run: |
                 echo "Mensaje transmitido por: $VILLANO"
+                echo "Contenido del mensaje: $MENSAJE"
+                echo "Prioridad del mensaje: $PRIORIDAD"
