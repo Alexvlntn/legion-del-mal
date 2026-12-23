@@ -17,6 +17,16 @@ on:
                 required: true
                 default: "mensaje default: (🦐) mensaje de prueba"
 
+            cowsay-character:
+                description: "Seleccione el personaje de cowsay:"
+                required: true
+                type: choice
+                options:
+                    - eyes
+                    - dragon
+                    - ghostbusters
+                    - tux
+
             prioridad:
                 description: "Seleccione la prioridad del mensaje:"
                 required: true
@@ -44,10 +54,11 @@ jobs:
                 VILLANO: ${{inputs.villano}}
                 MENSAJE: ${{inputs.mensaje}}
                 PRIORIDAD: ${{inputs.prioridad}}
+                COWSAY_CHARACTER: ${{inputs.cowsay-character}}
               run: |
                 echo "Mensaje transmitido por: $VILLANO"
                 echo "Contenido del mensaje: $MENSAJE"
                 echo "Prioridad del mensaje: $PRIORIDAD"
                 echo "Fecha: $(date -u +"%d/%m/%Y %H:%M:%S UTC")"
-                cowsay -f eyes "$MENSAJE"
+                cowsay -f $COWSAY_CHARACTER "$MENSAJE"
                 echo ". . ." 
