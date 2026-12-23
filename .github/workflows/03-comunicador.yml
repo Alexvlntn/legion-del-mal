@@ -30,9 +30,16 @@ jobs:
     transmitir-mensaje:
         runs-on: ubuntu-latest
         steps:
+            - name: Instalacion de dependencias 
+              run: |
+                sudo apt-get update
+                sudo apt-get install -y cowsay
+# cowsay: imprime mensajes en la terminal con un dibujo de una vaca u otros personajes
+
+
             - name: acceder a la fortaleza
               uses: actions/checkout@v4
-            - name: quien accedio
+            - name: Output del mensaje
               env: 
                 VILLANO: ${{inputs.villano}}
                 MENSAJE: ${{inputs.mensaje}}
@@ -41,3 +48,6 @@ jobs:
                 echo "Mensaje transmitido por: $VILLANO"
                 echo "Contenido del mensaje: $MENSAJE"
                 echo "Prioridad del mensaje: $PRIORIDAD"
+                echo "Fecha: $(date -u +"%d/%m/%Y %H:%M:%S UTC")"
+                cowsay -f eyes "$MENSAJE"
+                echo ". . ." 
