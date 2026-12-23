@@ -22,4 +22,5 @@ jobs:
             - name: quien accedio
               env: 
                 VILLANO: ${{inputs.villano}}
-              run: echo "Mensaje transmitido por: $VILLANO"
+              run: |
+                echo "Mensaje transmitido por: $VILLANO"
