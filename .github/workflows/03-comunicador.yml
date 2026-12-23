@@ -1,0 +1,25 @@
+name: (🦐) Comunicador de la legion
+
+on: 
+    workflow_dispatch:
+        inputs:
+            villano: 
+                description: "Seleccione nombre del villano:"
+                required: true
+                type: choice
+                options:
+                    - Lex Luthor
+                    - Joker
+                    - Thanos
+                    - Magneto
+
+jobs:
+    transmitir-mensaje:
+        runs-on: ubuntu-latest
+        steps:
+            - name: acceder a la fortaleza
+              uses: actions/checkout@v4
+            - name: quien accedio
+              env: 
+                VILLANO: ${{inputs.villano}}
+              run: echo "Mensaje transmitido por: $VILLANO"
